@@ -14,13 +14,13 @@ import { initializeFirestore } from 'firebase/firestore';
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-    apiKey: "AIzaSyAq3yOYwZfuMK__FbutuFlTjGIf77Rd4Eg",
-    authDomain: "flavorai-74084.firebaseapp.com",
-    projectId: "flavorai-74084",
-    storageBucket: "flavorai-74084.firebasestorage.app",
-    messagingSenderId: "905964722535",
-    appId: "1:905964722535:web:917a2bd0b23168c945b7c2",
-    measurementId: "G-LJ7FHPJ2YQ"
+    apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+    authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+    projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+    storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+    messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+    appId: import.meta.env.VITE_FIREBASE_APP_ID,
+    measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID
 };
 
 const app = initializeApp(firebaseConfig);
